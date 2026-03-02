@@ -1,19 +1,3 @@
-import img1 from "./images/sand.jpg";
-import img2 from "./images/sand_1.jpg";
-import img3 from "./images/sand_2.jpg";
-import img4 from "./images/sand_3.jpg";
-import img5 from "./images/chicken.jpg";
-import img6 from "./images/chicken_1.jpg";
-import img7 from "./images/chicken_2.jpg";
-import img8 from "./images/chicken_3.jpg";
-import img9 from "./images/noodle.jpg";
-import img10 from "./images/noodle_1.jpg";
-import img11 from "./images/noodle_2.jpg";
-import img12 from "./images/noodle_3.jpg";
-import img13 from "./images/pizza.jpg";
-import img14 from "./images/pizza_1.jpg";
-import img15 from "./images/pizza_2.jpg";
-import img16 from "./images/pizza_3.jpg";
 
 export const data = [
   {
