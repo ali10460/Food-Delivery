@@ -1,36 +1,34 @@
 import CardItem from "./CardItem";
 
-import pic1 from "../assets/chicken.jpg";
-import pic2 from "../assets/chicken_1.jpg";
-import pic3 from "../assets/chicken_2.jpg";
-import pic4 from "../assets/burger.jpg";
-
 function Cards() {
   const cards = [
     {
       id: 1,
       text: "Sun's Out, BOGO's Out",
       text1: "Through 28/6",
-      image: pic1,
+      image:
+        "https://images.pexels.com/photos/2673353/pexels-photo-2673353.jpeg",
     },
     {
       id: 2,
       text: "New Resturant",
       text1: "Added Daily",
-      image: pic2,
+      image:
+        "https://images.pexels.com/photos/1352270/pexels-photo-1352270.jpeg",
     },
     {
       id: 3,
       text: "We Deliver Dessert Too",
       text1: "Testy Treats",
-      image: pic3,
+      image:
+        "https://images.pexels.com/photos/12916879/pexels-photo-12916879.jpeg",
     },
-    //   {
-    //     id: 4,
-    //     text: "Sun's Out, BOGO's Out",
-    //     text1: "Through 28/6",
-    //     image: pic4
-    //   },
+      {
+        id: 4,
+        text: "Sun's Out, BOGO's Out",
+        text1: "Through 28/6",
+        image: "https://images.pexels.com/photos/60616/fried-chicken-chicken-fried-crunchy-60616.jpeg"
+      },
   ];
 
   return (

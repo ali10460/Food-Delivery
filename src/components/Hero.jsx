@@ -1,4 +1,3 @@
-import overlay from "../assets/overlay.jpg";
 
 function Hero() {
   return (
@@ -13,7 +12,11 @@ function Hero() {
             <span className="text-amber-500">Foods</span> Delivered
           </h1>
         </div>
-        <img className="w-full max-h-125 object-cover" src={overlay} alt="/" />
+        <img
+          className="w-full max-h-125 object-cover"
+          src="https://images.pexels.com/photos/1639562/pexels-photo-1639562.jpeg"
+          alt="/"
+        />
       </div>
     </div>
   );
